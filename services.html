@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="html-root">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mr.Rooster — Services</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Playfair+Display:wght@700;900&family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a class="brand" href="index.html">
+    <img src="1.png" class="brand-img" alt="Mr.Rooster" onerror="this.style.display='none';document.getElementById('bico').style.display='flex'">
+    <div class="brand-ico" id="bico" style="display:none">🐓</div>
+    <div>
+      <div class="brand-name">Mr.<span>Rooster</span></div>
+      <div class="brand-sub" id="nav-sub">Fertilized Eggs & Chicks</div>
+    </div>
+  </a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="index.html"                  data-ar="الرئيسية"    data-en="Home"         data-fr="Accueil">Home</a></li>
+      <li><a href="services.html" class="active" data-ar="خدماتنا"    data-en="Services"     data-fr="Services">Services</a></li>
+      <li><a href="about.html"                  data-ar="من نحن"      data-en="About Us"     data-fr="À propos">About Us</a></li>
+      <li><a href="process.html"                data-ar="طريقة العمل" data-en="Process"      data-fr="Processus">Process</a></li>
+      <li><a href="#contact" class="nav-cta"    data-ar="اطلب الآن 🛒" data-en="Order Now 🛒" data-fr="Commander 🛒">Order Now 🛒</a></li>
+    </ul>
+    <div class="lang-sw" id="lang-sw">
+      <button class="lang-btn" onclick="toggleLang()">
+        <span id="cf">🇬🇧</span><span id="cl">EN</span><span class="lang-arrow">▼</span>
+      </button>
+      <div class="lang-drop" id="lang-drop">
+        <div class="lang-opt"        onclick="setLang('ar')" data-lang="ar">🇸🇦 &nbsp; العربية</div>
+        <div class="lang-opt active" onclick="setLang('en')" data-lang="en">🇬🇧 &nbsp; English</div>
+        <div class="lang-opt"        onclick="setLang('fr')" data-lang="fr">🇫🇷 &nbsp; Français</div>
+      </div>
+    </div>
+    <button class="mob-toggle" id="mob-toggle" onclick="toggleMob()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mob-menu" id="mob-menu">
+  <a href="index.html"    data-ar="🏠 الرئيسية"    data-en="🏠 Home"       data-fr="🏠 Accueil">🏠 Home</a>
+  <a href="services.html" data-ar="🛒 خدماتنا"     data-en="🛒 Services"   data-fr="🛒 Services">🛒 Services</a>
+  <a href="about.html"    data-ar="👥 من نحن"      data-en="👥 About Us"   data-fr="👥 À propos">👥 About Us</a>
+  <a href="process.html"  data-ar="⚙️ طريقة العمل" data-en="⚙️ Process"   data-fr="⚙️ Processus">⚙️ Process</a>
+  <a href="#contact" class="mob-cta" data-ar="اطلب الآن 🛒" data-en="Order Now 🛒" data-fr="Commander 🛒">Order Now 🛒</a>
+  <div class="mob-langs">
+    <button class="mob-lang-btn"        onclick="setLang('ar')">🇸🇦 AR</button>
+    <button class="mob-lang-btn active" onclick="setLang('en')">🇬🇧 EN</button>
+    <button class="mob-lang-btn"        onclick="setLang('fr')">🇫🇷 FR</button>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="ph-tag sr"><span class="ph-dot"></span><span data-ar="منتجاتنا وخدماتنا" data-en="Our Products & Services" data-fr="Nos Produits & Services">Our Products & Services</span></div>
+  <h1 class="sr" data-ar="خدمات Mr.Rooster" data-en="Mr.Rooster <em>Services</em>" data-fr="Services <em>Mr.Rooster</em>">Mr.Rooster <em>Services</em></h1>
+  <p class="sr" data-ar="كل منتجاتنا بجودة مضمونة وشهادات بيطرية معتمدة" data-en="All our products with guaranteed quality and certified veterinary certificates. Choose what fits your project." data-fr="Tous nos produits avec qualité garantie et certificats vétérinaires certifiés.">All our products with guaranteed quality and certified veterinary certificates. Choose what fits your project.</p>
+  <div class="filter-wrap sr">
+    <button class="filter-btn active" data-filter="all"     data-ar="الكل"           data-en="All"          data-fr="Tout">All</button>
+    <button class="filter-btn"        data-filter="egg"     data-ar="🥚 البيض"        data-en="🥚 Eggs"      data-fr="🥚 Œufs">🥚 Eggs</button>
+    <button class="filter-btn"        data-filter="chick"   data-ar="🐣 الكتاكيت"    data-en="🐣 Chicks"    data-fr="🐣 Poussins">🐣 Chicks</button>
+    <button class="filter-btn"        data-filter="consult" data-ar="💡 الاستشارات"  data-en="💡 Consulting" data-fr="💡 Conseil">💡 Consulting</button>
+  </div>
+</div>
+
+<!-- SERVICES GRID -->
+<section class="section">
+  <div class="container">
+
+    <!-- Promo Banner -->
+    <div class="promo sr">
+      <div class="promo-icon">🎉</div>
+      <div>
+        <h4 data-ar="عرض خاص — أكثر من 500 كتكوت" data-en="Special Offer — Orders Over 500 Chicks" data-fr="Offre Spéciale — Plus de 500 Poussins">Special Offer — Orders Over 500 Chicks</h4>
+        <p  data-ar="خصم 10% وتوصيل مجاني"         data-en="10% discount + free delivery"          data-fr="10% réduction + livraison gratuite">10% discount + free delivery</p>
+      </div>
+      <a href="#contact" class="promo-btn" data-ar="احصل على العرض ←" data-en="Get Offer →" data-fr="Obtenir l'Offre →">Get Offer →</a>
+    </div>
+
+    <div id="svc-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:24px;">
+
+      <!-- ── EGGS ── -->
+      <div class="sec-label"><div class="sl-line"></div><span class="sl-text" data-ar="🥚 البيض المخصب" data-en="🥚 Fertilized Eggs" data-fr="🥚 Œufs Fécondés">🥚 Fertilized Eggs</span><div class="sl-line"></div></div>
+
+      <div class="svc-card sr" data-cat="egg">
+        <div class="svc-ico">🥚</div>
+        <div class="svc-badges">
+          <span class="pc-badge bg"  data-ar="الأكثر مبيعاً" data-en="Best Seller" data-fr="Plus Vendu">Best Seller</span>
+          <span class="pc-badge bgr" data-ar="متوفر"         data-en="Available"   data-fr="Disponible">Available</span>
+        </div>
+        <div class="svc-title" data-ar="بيض مخصب — سلالات حرة" data-en="Fertilized Eggs — Free Range" data-fr="Œufs Fécondés — Races Libres">Fertilized Eggs — Free Range</div>
+        <div class="svc-desc"  data-ar="بيض مخصب من أمهات صحيحة بنسبة تخصيب تفوق 96%. مناسب لجميع أجهزة التفريخ." data-en="Fertilized eggs from healthy selected hens with over 96% fertility rate. Suitable for all incubators." data-fr="Œufs fécondés de poules sélectionnées avec taux >96%. Adapté à tous les incubateurs.">Fertilized eggs from healthy selected hens with over 96% fertility rate. Suitable for all incubators.</div>
+        <ul class="svc-list">
+          <li><span class="chk">✓</span><span data-ar="+96% نسبة تخصيب"       data-en="+96% fertility guaranteed"  data-fr="+96% fertilité garantie">+96% fertility guaranteed</span></li>
+          <li><span class="chk">✓</span><span data-ar="فحص Candling لكل بيضة" data-en="Candling check per egg"      data-fr="Contrôle Candling par œuf">Candling check per egg</span></li>
+          <li><span class="chk">✓</span><span data-ar="شهادة بيطرية معتمدة"   data-en="Certified vet certificate"   data-fr="Certificat vétérinaire">Certified vet certificate</span></li>
+          <li><span class="chk">✓</span><span data-ar="تغليف احترافي للنقل"   data-en="Professional packaging"      data-fr="Emballage professionnel">Professional packaging</span></li>
+        </ul>
+        <div class="price-row">
+          <span class="price-lbl" data-ar="السعر" data-en="Price" data-fr="Prix">Price</span>
+          <span class="price-val" data-ar="حسب الكمية" data-en="By Quantity <span>— Contact Us</span>" data-fr="Selon Quantité">By Quantity <span>— Contact Us</span></span>
+        </div>
+        <a href="#contact" class="btn-cmd" data-ar="🛒 اطلب الآن — COMMAND" data-en="🛒 Order Now — COMMAND" data-fr="🛒 Commander — COMMAND">🛒 Order Now — COMMAND</a>
+      </div>
+
+      <div class="svc-card sr" data-cat="egg">
+  <div class="svc-ico">🥚</div>
+  <div class="svc-badges">
+    <span class="pc-badge bg" data-ar="جديد" data-en="New" data-fr="Nouveau">New</span>
+  </div>
+  <div class="svc-title" data-ar="سلالة الأسترالورب" data-en="Ostarlorb" data-fr="Ostarlorb">Product Name</div>
+  <div class="svc-desc"  data-ar="وصف المنتج" data-en="Product description here" data-fr="Description du produit">Product description here</div>
+  <ul class="svc-list">
+    <li><span class="chk">✓</span><span data-ar="ميزة 1" data-en="Feature 1" data-fr="Fonctionnalité 1">Feature 1</span></li>
+    <li><span class="chk">✓</span><span data-ar="ميزة 2" data-en="Feature 2" data-fr="Fonctionnalité 2">Feature 2</span></li>
+  </ul>
+  <a href="#contact" class="btn-cmd" data-ar="🛒 اطلب الآن" data-en="🛒 Order Now" data-fr="🛒 Commander">🛒 Order Now</a>
+</div>
+
+      <div class="svc-card sr" data-cat="egg" style="transition-delay:.1s">
+        <div class="svc-ico">🌑</div>
+        <div class="svc-badges">
+          <span class="pc-badge bb"  data-ar="سلالة نادرة" data-en="Rare Breed"  data-fr="Race Rare">Rare Breed</span>
+          <span class="pc-badge bgr" data-ar="متوفر"       data-en="Available"   data-fr="Disponible">Available</span>
+        </div>
+        <div class="svc-title" data-ar="بيض مخصب — سلالة سيلكي" data-en="Fertilized Eggs — Silkie Breed" data-fr="Œufs Fécondés — Race Silkie">Fertilized Eggs — Silkie Breed</div>
+        <div class="svc-desc"  data-ar="سلالة آسيوية نادرة ذات قيمة سوقية عالية. بيض مخصب من أمهات أصيلة 100%." data-en="Rare Asian breed with high market value. Fertilized eggs from 100% purebred hens." data-fr="Race asiatique rare à haute valeur marchande. Œufs de poules 100% race pure.">Rare Asian breed with high market value. Fertilized eggs from 100% purebred hens.</div>
+        <ul class="svc-list">
+          <li><span class="chk">✓</span><span data-ar="سيلكي أصيلة 100%"    data-en="100% pure Silkie"       data-fr="Silkie 100% pure">100% pure Silkie</span></li>
+          <li><span class="chk">✓</span><span data-ar="نادرة في السوق المحلي" data-en="Rare in local market"   data-fr="Rare sur le marché local">Rare in local market</span></li>
+          <li><span class="chk">✓</span><span data-ar="قيمة سوقية عالية"     data-en="High market value"      data-fr="Haute valeur marchande">High market value</span></li>
+          <li><span class="chk">✓</span><span data-ar="كميات محدودة"          data-en="Limited quantities"     data-fr="Quantités limitées">Limited quantities</span></li>
+        </ul>
+        <div class="price-row">
+          <span class="price-lbl" data-ar="السعر" data-en="Price" data-fr="Prix">Price</span>
+          <span class="price-val" data-ar="حسب الكمية" data-en="By Quantity" data-fr="Selon Quantité">By Quantity</span>
+        </div>
+        <a href="#contact" class="btn-cmd" data-ar="🛒 اطلب الآن" data-en="🛒 Order Now" data-fr="🛒 Commander">🛒 Order Now</a>
+      </div>
+
+      <!-- ── CHICKS ── -->
+      <div class="sec-label"><div class="sl-line"></div><span class="sl-text" data-ar="🐣 الكتاكيت" data-en="🐣 Chicks" data-fr="🐣 Poussins">🐣 Chicks</span><div class="sl-line"></div></div>
+
+      <div class="svc-card sr" data-cat="chick">
+        <div class="svc-ico">🐣</div>
+        <div class="svc-badges">
+          <span class="pc-badge bg"  data-ar="يومي"   data-en="Daily"     data-fr="Quotidien">Daily</span>
+          <span class="pc-badge bgr" data-ar="متوفر"  data-en="Available" data-fr="Disponible">Available</span>
+        </div>
+        <div class="svc-title" data-ar="كتكوت سلالات حرة — عمر يوم" data-en="Free-Range Chicks — Day Old" data-fr="Poussins Races Libres — 1 Jour">Free-Range Chicks — Day Old</div>
+        <div class="svc-desc"  data-ar="كتاكيت طازجة من يوم الفقس، مطعمة وبصحة ممتازة، تُسلَّم خلال 12 ساعة." data-en="Fresh day-old chicks, vaccinated and in excellent health, delivered within 12 hours of hatching." data-fr="Poussins d'un jour frais, vaccinés, livrés dans les 12 heures.">Fresh day-old chicks, vaccinated and in excellent health, delivered within 12 hours of hatching.</div>
+        <ul class="svc-list">
+          <li><span class="chk">✓</span><span data-ar="مطعم من اليوم الأول"    data-en="Vaccinated day one"          data-fr="Vacciné dès le 1er jour">Vaccinated day one</span></li>
+          <li><span class="chk">✓</span><span data-ar="فرز جنسي متاح"          data-en="Sex sorting available"        data-fr="Tri par sexe disponible">Sex sorting available</span></li>
+          <li><span class="chk">✓</span><span data-ar="كميات كبيرة باستمرار"   data-en="Large quantities available"   data-fr="Grandes quantités disponibles">Large quantities available</span></li>
+          <li><span class="chk">✓</span><span data-ar="دعم فني ما بعد البيع"   data-en="After-sales support"          data-fr="Support après-vente">After-sales support</span></li>
+        </ul>
+        <div class="price-row">
+          <span class="price-lbl" data-ar="السعر" data-en="Price" data-fr="Prix">Price</span>
+          <span class="price-val" data-ar="حسب الكمية" data-en="By Quantity" data-fr="Selon Quantité">By Quantity</span>
+        </div>
+        <a href="#contact" class="btn-cmd" data-ar="🛒 اطلب الآن — COMMAND" data-en="🛒 Order Now — COMMAND" data-fr="🛒 Commander — COMMAND">🛒 Order Now — COMMAND</a>
+      </div>
+
+      <div class="svc-card sr" data-cat="chick" style="transition-delay:.1s">
+        <div class="svc-ico">🐔</div>
+        <div class="svc-badges">
+          <span class="pc-badge bb"  data-ar="عمر شهر" data-en="1 Month Old" data-fr="1 Mois">1 Month Old</span>
+          <span class="pc-badge bgr" data-ar="متوفر"   data-en="Available"   data-fr="Disponible">Available</span>
+        </div>
+        <div class="svc-title" data-ar="كتكوت سلالات حرة — عمر شهر" data-en="Free-Range Chicks — 1 Month" data-fr="Poussins Races Libres — 1 Mois">Free-Range Chicks — 1 Month</div>
+        <div class="svc-desc"  data-ar="اجتازت مرحلة الاستارتر الحساسة. أقوى وأكثر مقاومة، جاهزة للتربية الفورية." data-en="Past the critical starter phase. Stronger and more resistant, ready for immediate raising without risk." data-fr="Passé la phase critique. Plus forts et résistants, prêts pour l'élevage immédiat.">Past the critical starter phase. Stronger and more resistant, ready for immediate raising without risk.</div>
+        <ul class="svc-list">
+          <li><span class="chk">✓</span><span data-ar="تجاوزت مرحلة الاستارتر" data-en="Past starter phase"         data-fr="Phase starter dépassée">Past starter phase</span></li>
+          <li><span class="chk">✓</span><span data-ar="جميع التطعيمات مكتملة"  data-en="All vaccinations complete"  data-fr="Toutes vaccinations complètes">All vaccinations complete</span></li>
+          <li><span class="chk">✓</span><span data-ar="مقاومة عالية للأمراض"   data-en="High disease resistance"    data-fr="Haute résistance maladies">High disease resistance</span></li>
+          <li><span class="chk">✓</span><span data-ar="مثالية للمبتدئين"         data-en="Perfect for beginners"      data-fr="Parfait pour débutants">Perfect for beginners</span></li>
+        </ul>
+        <div class="price-row">
+          <span class="price-lbl" data-ar="السعر" data-en="Price" data-fr="Prix">Price</span>
+          <span class="price-val" data-ar="حسب الكمية" data-en="By Quantity" data-fr="Selon Quantité">By Quantity</span>
+        </div>
+        <a href="#contact" class="btn-cmd" data-ar="🛒 اطلب الآن — COMMAND" data-en="🛒 Order Now — COMMAND" data-fr="🛒 Commander — COMMAND">🛒 Order Now — COMMAND</a>
+      </div>
+
+      <div class="svc-card sr" data-cat="chick" style="transition-delay:.2s">
+        <div class="svc-ico">🦃</div>
+        <div class="svc-badges">
+          <span class="pc-badge bb"  data-ar="جديد"  data-en="New"       data-fr="Nouveau">New</span>
+          <span class="pc-badge bgr" data-ar="متوفر" data-en="Available" data-fr="Disponible">Available</span>
+        </div>
+        <div class="svc-title" data-ar="كتكوت رومي تركي — عمر يوم" data-en="Turkish Rumi Chick — Day Old" data-fr="Poussin Roumi Turc — 1 Jour">Turkish Rumi Chick — Day Old</div>
+        <div class="svc-desc"  data-ar="سلالة رومي أمريكية أصيلة تتميز بضخامة الحجم وجودة اللحم العالية ونمو سريع جداً." data-en="Authentic American Rumi breed known for large size and high meat quality. Very fast growth rate." data-fr="Race Roumi américaine authentique connue pour sa grande taille et la qualité de sa viande.">Authentic American Rumi breed known for large size and high meat quality. Very fast growth rate.</div>
+        <ul class="svc-list">
+          <li><span class="chk">✓</span><span data-ar="سلالة أمريكية أصيلة"      data-en="Authentic American breed"     data-fr="Race américaine authentique">Authentic American breed</span></li>
+          <li><span class="chk">✓</span><span data-ar="نمو سريع جداً"             data-en="Very fast growth"              data-fr="Croissance très rapide">Very fast growth</span></li>
+          <li><span class="chk">✓</span><span data-ar="مناسب للمشاريع الكبيرة"   data-en="Suitable for large projects"   data-fr="Convient grands projets">Suitable for large projects</span></li>
+          <li><span class="chk">✓</span><span data-ar="شهادات مستوردة"            data-en="Import certificates"           data-fr="Certificats importation">Import certificates</span></li>
+        </ul>
+        <div class="price-row">
+          <span class="price-lbl" data-ar="السعر" data-en="Price" data-fr="Prix">Price</span>
+          <span class="price-val" data-ar="حسب الكمية" data-en="By Quantity" data-fr="Selon Quantité">By Quantity</span>
+        </div>
+        <a href="#contact" class="btn-cmd" data-ar="🛒 اطلب الآن — COMMAND" data-en="🛒 Order Now — COMMAND" data-fr="🛒 Commander — COMMAND">🛒 Order Now — COMMAND</a>
+      </div>
+
+      <!-- ── CONSULTING ── -->
+      <div class="sec-label"><div class="sl-line"></div><span class="sl-text" data-ar="💡 الاستشارات" data-en="💡 Consulting" data-fr="💡 Conseil">💡 Consulting</span><div class="sl-line"></div></div>
+
+      <div class="svc-card sr" data-cat="consult">
+        <div class="svc-ico">💡</div>
+        <div class="svc-badges">
+          <span class="pc-badge bg" data-ar="خدمة متميزة" data-en="Premium Service" data-fr="Service Premium">Premium Service</span>
+        </div>
+        <div class="svc-title" data-ar="استشارة إنشاء مشروع دواجن" data-en="Poultry Project Consulting" data-fr="Conseil en Projet Avicole">Poultry Project Consulting</div>
+        <div class="svc-desc"  data-ar="من الصفر حتى الإنتاج. نساعدك في تصميم مزرعتك واختيار المعدات والسلالات." data-en="From scratch to production. We help you design your farm, choose equipment and select the right breeds." data-fr="De zéro à la production. Nous vous aidons à concevoir votre ferme et choisir les bonnes races.">From scratch to production. We help you design your farm, choose equipment and select the right breeds.</div>
+        <ul class="svc-list">
+          <li><span class="chk">✓</span><span data-ar="دراسة جدوى كاملة"     data-en="Complete feasibility study"   data-fr="Étude de faisabilité">Complete feasibility study</span></li>
+          <li><span class="chk">✓</span><span data-ar="تصميم المزرعة والمحاضن" data-en="Farm & incubator design"     data-fr="Conception ferme & incubateurs">Farm & incubator design</span></li>
+          <li><span class="chk">✓</span><span data-ar="متابعة 3 أشهر مجانية" data-en="3 months free follow-up"      data-fr="3 mois suivi gratuit">3 months free follow-up</span></li>
+          <li><span class="chk">✓</span><span data-ar="دعم فني مستمر"         data-en="Continuous technical support"  data-fr="Support technique continu">Continuous technical support</span></li>
+        </ul>
+        <div class="price-row">
+          <span class="price-lbl" data-ar="النوع" data-en="Type" data-fr="Type">Type</span>
+          <span class="price-val" style="font-size:15px" data-ar="مدفوعة — قابلة للتفاوض" data-en="Paid — Negotiable" data-fr="Payant — Négociable">Paid — Negotiable</span>
+        </div>
+        <a href="#contact" class="btn-cmd" data-ar="💬 احجز استشارة" data-en="💬 Book Consultation" data-fr="💬 Réserver">💬 Book Consultation</a>
+      </div>
+
+      <!-- OUT OF STOCK -->
+      <div class="svc-card oos sr" data-cat="consult" style="transition-delay:.1s">
+        <div class="svc-ico">🔧</div>
+        <div class="svc-badges">
+          <span class="pc-badge bout" data-ar="غير متاح حالياً" data-en="Unavailable" data-fr="Indisponible">Unavailable</span>
+        </div>
+        <div class="svc-title" data-ar="تركيب نظام ESP32 الذكي" data-en="Smart ESP32 System Setup" data-fr="Installation Système ESP32">Smart ESP32 System Setup</div>
+        <div class="svc-desc"  data-ar="تركيب وبرمجة نظام مراقبة ذكي لمحاضنك مع تكامل Azure IoT." data-en="Installation and programming of a smart monitoring system for your incubators with Azure IoT integration." data-fr="Installation d'un système de surveillance intelligent avec intégration Azure IoT.">Installation and programming of a smart monitoring system for your incubators with Azure IoT integration.</div>
+        <ul class="svc-list">
+          <li><span class="chk">✓</span><span data-ar="حساسات حرارة ورطوبة" data-en="Temp & humidity sensors"   data-fr="Capteurs temp. & humidité">Temp & humidity sensors</span></li>
+          <li><span class="chk">✓</span><span data-ar="تكامل Azure IoT"      data-en="Azure IoT integration"    data-fr="Intégration Azure IoT">Azure IoT integration</span></li>
+          <li><span class="chk">✓</span><span data-ar="داشبورد على الموبايل" data-en="Mobile dashboard"         data-fr="Tableau de bord mobile">Mobile dashboard</span></li>
+          <li><span class="chk">✓</span><span data-ar="دعم تقني سنة"         data-en="1 year support"           data-fr="1 an support">1 year support</span></li>
+        </ul>
+        <div class="price-row">
+          <span class="price-lbl" data-ar="الحالة" data-en="Status" data-fr="Statut">Status</span>
+          <span class="price-val" style="font-size:15px;color:var(--char-xl)" data-ar="غير متاح مؤقتاً" data-en="Temporarily Unavailable" data-fr="Temporairement Indisponible">Temporarily Unavailable</span>
+        </div>
+        <span class="btn-cmd-dis" data-ar="⏳ قريباً" data-en="⏳ Coming Soon" data-fr="⏳ Bientôt">⏳ Coming Soon</span>
+      </div>
+
+    </div><!-- end svc-grid -->
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec" id="contact">
+  <div class="container" style="text-align:center">
+    <h2 class="sr" data-ar="لم تجد ما تبحث عنه؟" data-en="Didn't Find What You Need? <em>Contact Us</em>" data-fr="Pas Trouvé? <em>Contactez-Nous</em>">Didn't Find What You Need? <em>Contact Us</em></h2>
+    <p class="sr" data-ar="نقبل الطلبات الخاصة والكميات الكبيرة. فريقنا متاح 24/7." data-en="We accept special orders and large quantities. Our team is available 24/7." data-fr="Nous acceptons les commandes spéciales. Notre équipe est disponible 24h/24.">We accept special orders and large quantities. Our team is available 24/7.</p>
+    <div class="cta-btns sr">
+      <a href="tel:+212600000000" class="btn-gold">📞 <span data-ar="اتصل بنا" data-en="Call Us" data-fr="Appelez-Nous">Call Us</span></a>
+      <a href="https://wa.me/212600000000" class="btn-out-w">💬 WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand-name">Mr.<span>Rooster</span></div>
+        <p class="foot-desc" data-ar="متخصصون في إنتاج البيض المخصب والكتاكيت. جودة لا تُنافَس منذ 2009." data-en="Specialists in fertilized eggs & free-range chicks. Unmatched quality since 2009." data-fr="Spécialisés en œufs fécondés et poussins. Qualité inégalée depuis 2009.">Specialists in fertilized eggs & free-range chicks. Unmatched quality since 2009.</p>
+      </div>
+      <div class="foot-col">
+        <h4 data-ar="الصفحات" data-en="Pages" data-fr="Pages">Pages</h4>
+        <ul>
+          <li><a href="index.html"    data-ar="الرئيسية"    data-en="Home"       data-fr="Accueil">Home</a></li>
+          <li><a href="services.html" data-ar="خدماتنا"     data-en="Services"   data-fr="Services">Services</a></li>
+          <li><a href="about.html"    data-ar="من نحن"      data-en="About Us"   data-fr="À propos">About Us</a></li>
+          <li><a href="process.html"  data-ar="طريقة العمل" data-en="Process"    data-fr="Processus">Process</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4 data-ar="المنتجات" data-en="Products" data-fr="Produits">Products</h4>
+        <ul>
+          <li><a href="services.html" data-ar="البيض المخصب"   data-en="Fertilized Eggs"  data-fr="Œufs Fécondés">Fertilized Eggs</a></li>
+          <li><a href="services.html" data-ar="كتكوت عمر يوم"  data-en="Day-Old Chicks"   data-fr="Poussins 1 Jour">Day-Old Chicks</a></li>
+          <li><a href="services.html" data-ar="كتكوت عمر شهر"  data-en="Month-Old Chicks" data-fr="Poussins 1 Mois">Month-Old Chicks</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4 data-ar="تواصل" data-en="Contact" data-fr="Contact">Contact</h4>
+        <ul>
+          <li><a href="tel:+212600000000">📞 +212 6XX XXX XXX</a></li>
+          <li><a href="https://wa.me/212600000000">💬 WhatsApp</a></li>
+          <li><a href="mailto:info@mrrooster.com">📧 info@mrrooster.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2024 Mr.Rooster — <span data-ar="جميع الحقوق محفوظة" data-en="All Rights Reserved" data-fr="Tous Droits Réservés">All Rights Reserved</span></span>
+      <span>🐓 Eggs · Day-Old · Month-Old</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="html-root">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mr.Rooster — Our Process</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Playfair+Display:wght@700;900&family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a class="brand" href="index.html">
+    <img src="1.png" class="brand-img" alt="Mr.Rooster" onerror="this.style.display='none';document.getElementById('bico').style.display='flex'">
+    <div class="brand-ico" id="bico" style="display:none">🐓</div>
+    <div>
+      <div class="brand-name">Mr.<span>Rooster</span></div>
+      <div class="brand-sub" id="nav-sub">Fertilized Eggs & Chicks</div>
+    </div>
+  </a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="index.html"                   data-ar="الرئيسية"    data-en="Home"         data-fr="Accueil">Home</a></li>
+      <li><a href="services.html"                data-ar="خدماتنا"     data-en="Services"     data-fr="Services">Services</a></li>
+      <li><a href="about.html"                   data-ar="من نحن"      data-en="About Us"     data-fr="À propos">About Us</a></li>
+      <li><a href="process.html" class="active"  data-ar="طريقة العمل" data-en="Process"      data-fr="Processus">Process</a></li>
+      <li><a href="#contact" class="nav-cta"     data-ar="اطلب الآن 🛒" data-en="Order Now 🛒" data-fr="Commander 🛒">Order Now 🛒</a></li>
+    </ul>
+    <div class="lang-sw" id="lang-sw">
+      <button class="lang-btn" onclick="toggleLang()">
+        <span id="cf">🇬🇧</span><span id="cl">EN</span><span class="lang-arrow">▼</span>
+      </button>
+      <div class="lang-drop" id="lang-drop">
+        <div class="lang-opt"        onclick="setLang('ar')" data-lang="ar">🇸🇦 &nbsp; العربية</div>
+        <div class="lang-opt active" onclick="setLang('en')" data-lang="en">🇬🇧 &nbsp; English</div>
+        <div class="lang-opt"        onclick="setLang('fr')" data-lang="fr">🇫🇷 &nbsp; Français</div>
+      </div>
+    </div>
+    <button class="mob-toggle" id="mob-toggle" onclick="toggleMob()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mob-menu" id="mob-menu">
+  <a href="index.html"    data-ar="🏠 الرئيسية"    data-en="🏠 Home"       data-fr="🏠 Accueil">🏠 Home</a>
+  <a href="services.html" data-ar="🛒 خدماتنا"     data-en="🛒 Services"   data-fr="🛒 Services">🛒 Services</a>
+  <a href="about.html"    data-ar="👥 من نحن"      data-en="👥 About Us"   data-fr="👥 À propos">👥 About Us</a>
+  <a href="process.html"  data-ar="⚙️ طريقة العمل" data-en="⚙️ Process"   data-fr="⚙️ Processus">⚙️ Process</a>
+  <a href="#contact" class="mob-cta" data-ar="اطلب الآن 🛒" data-en="Order Now 🛒" data-fr="Commander 🛒">Order Now 🛒</a>
+  <div class="mob-langs">
+    <button class="mob-lang-btn"        onclick="setLang('ar')">🇸🇦 AR</button>
+    <button class="mob-lang-btn active" onclick="setLang('en')">🇬🇧 EN</button>
+    <button class="mob-lang-btn"        onclick="setLang('fr')">🇫🇷 FR</button>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="ph-tag sr"><span class="ph-dot"></span><span data-ar="العملية الكاملة" data-en="The Full Process" data-fr="Le Processus Complet">The Full Process</span></div>
+  <h1 class="sr" data-ar="من البيضة إلى الكتكوت" data-en="From Egg <em>To Chick</em>" data-fr="De l'Œuf <em>Au Poussin</em>">From Egg <em>To Chick</em></h1>
+  <p class="sr" data-ar="5 مراحل محكومة رقمياً بـ ESP32 وAzure — شفافية كاملة في كل خطوة" data-en="5 stages digitally controlled by ESP32 and Azure IoT — complete transparency at every step" data-fr="5 étapes contrôlées numériquement par ESP32 et Azure IoT — transparence totale à chaque étape">5 stages digitally controlled by ESP32 and Azure IoT — complete transparency at every step</p>
+</div>
+
+<!-- OVERVIEW NUMBERS -->
+<div class="overview">
+  <div class="ov-grid">
+    <div class="ov-item sr">                              <span class="ov-n">5</span>    <span class="ov-l" data-ar="مراحل إنتاج"      data-en="Stages"          data-fr="Étapes">Stages</span></div>
+    <div class="ov-item sr" style="transition-delay:.1s"><span class="ov-n">21</span>   <span class="ov-l" data-ar="يوم دورة التفقيس" data-en="Day Cycle"       data-fr="Jours Cycle">Day Cycle</span></div>
+    <div class="ov-item sr" style="transition-delay:.2s"><span class="ov-n">96%</span>  <span class="ov-l" data-ar="نسبة التفقيس"     data-en="Hatch Rate"      data-fr="Taux Éclosion">Hatch Rate</span></div>
+    <div class="ov-item sr" style="transition-delay:.3s"><span class="ov-n">24/7</span> <span class="ov-l" data-ar="مراقبة ESP32"     data-en="ESP32 Monitor"   data-fr="Surveillance">ESP32 Monitor</span></div>
+    <div class="ov-item sr" style="transition-delay:.4s"><span class="ov-n">12h</span>  <span class="ov-l" data-ar="وقت التسليم"      data-en="Delivery Time"   data-fr="Délai Livraison">Delivery Time</span></div>
+  </div>
+</div>
+
+<!-- VERTICAL STEPS + PANEL -->
+<section class="section">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:60px" class="sr">
+      <div class="eyebrow" data-ar="⚙️ كيف نعمل" data-en="⚙️ How We Work" data-fr="⚙️ Comment Nous Travaillons">⚙️ How We Work</div>
+      <h2 class="sec-title" data-ar="دورة الإنتاج الكاملة" data-en="The Complete <em>Production Cycle</em>" data-fr="Le Cycle de Production <em>Complet</em>">The Complete <em>Production Cycle</em></h2>
+      <p class="sec-desc" style="max-width:500px;margin:0 auto" data-ar="اضغط على أي مرحلة لرؤية التفاصيل" data-en="Click on any stage to see full details and live ESP32 data" data-fr="Cliquez sur n'importe quelle étape pour voir les détails">Click on any stage to see full details and live ESP32 data</p>
+    </div>
+
+    <div class="steps-layout">
+
+      <!-- ★ STEPS LIST — لإضافة مرحلة: انسخ .step-item وغير data-panel -->
+      <div class="steps-list sr-l">
+
+        <div class="step-item active" data-panel="reception">
+          <div class="step-c">📦<span class="sn">1</span></div>
+          <div class="step-body">
+            <span class="step-tag" data-ar="اليوم 0" data-en="Day 0" data-fr="Jour 0">Day 0</span>
+            <div class="step-title" data-ar="استلام وفرز البيض" data-en="Egg Reception & Sorting" data-fr="Réception & Tri des Œufs">Egg Reception & Sorting</div>
+            <div class="step-desc" data-ar="يُستقبل البيض من الأمهات المختارة ويُفرز حسب الحجم والشكل والجودة. أي بيض لا يجتاز المعايير يُرفض فوراً." data-en="Eggs are received from selected hens and sorted by size, shape and quality. Any egg not meeting standards is immediately rejected." data-fr="Les œufs sont reçus et triés par taille, forme et qualité. Tout œuf non conforme est immédiatement rejeté.">Eggs are received from selected hens and sorted by size, shape and quality. Any egg not meeting standards is immediately rejected.</div>
+            <div class="step-chips">
+              <span class="chip" data-ar="🔍 فرز يدوي"    data-en="🔍 Manual Sort"     data-fr="🔍 Tri Manuel">🔍 Manual Sort</span>
+              <span class="chip" data-ar="📏 معايير صارمة" data-en="📏 Strict Standards" data-fr="📏 Normes Strictes">📏 Strict Standards</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-item" data-panel="candling">
+          <div class="step-c">🔦<span class="sn">2</span></div>
+          <div class="step-body">
+            <span class="step-tag" data-ar="اليوم 0" data-en="Day 0" data-fr="Jour 0">Day 0</span>
+            <div class="step-title" data-ar="الفحص الرقمي — Candling" data-en="Digital Inspection — Candling" data-fr="Inspection Numérique — Candling">Digital Inspection — Candling</div>
+            <div class="step-desc" data-ar="كل بيضة تُفحص بضوء UV لاكتشاف البيض غير المخصب أو ذي العيوب الداخلية قبل دخول المحضنة." data-en="Every egg is checked with UV laser light to detect unfertilized or internally defective eggs before incubation." data-fr="Chaque œuf est vérifié à la lumière laser UV pour détecter les œufs non fécondés ou défectueux.">Every egg is checked with UV laser light to detect unfertilized or internally defective eggs before incubation.</div>
+            <div class="step-chips">
+              <span class="chip">💡 UV Laser</span>
+              <span class="chip" data-ar="📊 96% دقة" data-en="📊 96% Accuracy" data-fr="📊 96% Précision">📊 96% Accuracy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-item" data-panel="incubation">
+          <div class="step-c">🌡️<span class="sn">3</span></div>
+          <div class="step-body">
+            <span class="step-tag" data-ar="اليوم 1 ← 18" data-en="Day 1 → 18" data-fr="Jour 1 → 18">Day 1 → 18</span>
+            <div class="step-title" data-ar="التحضين الذكي — ESP32+Azure" data-en="Smart Incubation — ESP32+Azure" data-fr="Incubation Intelligente — ESP32+Azure">Smart Incubation — ESP32+Azure</div>
+            <div class="step-desc" data-ar="المحضنة مضبوطة رقمياً على 37.8°C ورطوبة 65%. حساسات ESP32 تراقب كل 30 ثانية وترسل البيانات لـ Azure Cloud للتحليل الفوري." data-en="Incubator is digitally set at 37.8°C and 65% humidity. ESP32 sensors monitor every 30 seconds and send data to Azure Cloud for real-time analysis and auto-correction." data-fr="L'incubateur est réglé à 37.8°C et 65% humidité. Les capteurs ESP32 surveillent toutes les 30 secondes et envoient les données à Azure Cloud.">Incubator is digitally set at 37.8°C and 65% humidity. ESP32 sensors monitor every 30 seconds and send data to Azure Cloud for real-time analysis and auto-correction.</div>
+            <div class="step-chips">
+              <span class="chip">🔌 ESP32</span>
+              <span class="chip">☁️ Azure IoT</span>
+              <span class="chip">🌡️ 37.8°C</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-item" data-panel="hatching">
+          <div class="step-c">🥚<span class="sn">4</span></div>
+          <div class="step-body">
+            <span class="step-tag" data-ar="اليوم 19 ← 21" data-en="Day 19 → 21" data-fr="Jour 19 → 21">Day 19 → 21</span>
+            <div class="step-title" data-ar="غرفة الفقس" data-en="Hatching Room" data-fr="Salle d'Éclosion">Hatching Room</div>
+            <div class="step-desc" data-ar="في اليوم 19 ينتقل البيض لغرفة فقس خاصة. الرطوبة ترتفع لـ 70% والتقليب يتوقف. المرحلة الأكثر حساسية في الدورة." data-en="On day 19, eggs move to a special hatching room. Humidity rises to 70% and turning stops. The most critical phase of the entire cycle." data-fr="Au jour 19, les œufs passent dans une salle d'éclosion. L'humidité monte à 70% et le retournement s'arrête.">On day 19, eggs move to a special hatching room. Humidity rises to 70% and turning stops. The most critical phase of the entire cycle.</div>
+            <div class="step-chips">
+              <span class="chip" data-ar="💧 رطوبة 70%" data-en="💧 70% Humidity" data-fr="💧 70% Humidité">💧 70% Humidity</span>
+              <span class="chip" data-ar="📅 يوم 19-21"  data-en="📅 Day 19-21"   data-fr="📅 Jour 19-21">📅 Day 19-21</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-item" data-panel="delivery">
+          <div class="step-c">🐣<span class="sn">5</span></div>
+          <div class="step-body">
+            <span class="step-tag" data-ar="اليوم 21" data-en="Day 21" data-fr="Jour 21">Day 21</span>
+            <div class="step-title" data-ar="الفقس والتسليم" data-en="Hatch & Delivery" data-fr="Éclosion & Livraison">Hatch & Delivery</div>
+            <div class="step-desc" data-ar="خلال 12 ساعة من الفقس يُسلَّم مع شهادة صحية كاملة. أو ينتقل لقسم التربية لإنتاج كتاكيت عمر شهر." data-en="Within 12 hours of hatching, chicks are delivered with a complete health certificate. Or transferred to the rearing section to produce month-old chicks." data-fr="Dans les 12 heures suivant l'éclosion, les poussins sont livrés avec un certificat de santé complet.">Within 12 hours of hatching, chicks are delivered with a complete health certificate. Or transferred to the rearing section to produce month-old chicks.</div>
+            <div class="step-chips">
+              <span class="chip" data-ar="🚚 توصيل 12h"   data-en="🚚 12h Delivery"     data-fr="🚚 Livraison 12h">🚚 12h Delivery</span>
+              <span class="chip" data-ar="📜 شهادة بيطرية" data-en="📜 Vet Certificate"  data-fr="📜 Certificat Vét.">📜 Vet Certificate</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end steps-list -->
+
+      <!-- DETAIL PANEL -->
+      <div class="detail-panel sr-r">
+        <div class="panel-card">
+          <div class="panel-icon" id="p-icon">📦</div>
+          <span class="panel-badge" id="p-badge">Day 0</span>
+          <div class="panel-title" id="p-title">Egg Reception & Sorting</div>
+          <div class="panel-desc"  id="p-desc">Every egg passes strict acceptance criteria: size, shape, shell cleanliness, and hen age. Immediate rejection for any non-conforming egg ensures maximum hatch rate.</div>
+          <div class="panel-specs" id="p-specs">
+            <div class="spec-item"><span class="spec-val">100%</span><span class="spec-label">Sort Rate</span></div>
+            <div class="spec-item"><span class="spec-val">0</span><span class="spec-label">Days Incubated</span></div>
+          </div>
+          <div class="panel-progress" id="p-progress">
+            <div class="pp-row"><span class="pp-label">Selection Accuracy</span><span class="pp-val">98%</span></div>
+            <div class="pp-bar"><div class="pp-fill" style="width:98%"></div></div>
+            <div class="pp-row"><span class="pp-label">Processing Speed</span><span class="pp-val">500/hr</span></div>
+            <div class="pp-bar"><div class="pp-fill" style="width:85%"></div></div>
+          </div>
+        </div>
+
+        <!-- ESP32 LIVE DATA -->
+        <div class="esp-card">
+          <div class="esp-head">
+            <h4 data-ar="🖥️ بيانات المحضنة — مباشر" data-en="🖥️ Incubator Data — Live" data-fr="🖥️ Données Incubateur — Direct">🖥️ Incubator Data — Live</h4>
+            <span class="live-pill"><span class="ldot"></span>LIVE</span>
+          </div>
+          <div class="esp-sensors">
+            <div class="es-item"><span class="es-val" id="live-temp">37.8<span class="u">°C</span></span><span class="es-name" data-ar="حرارة" data-en="Temp" data-fr="Temp">Temp</span></div>
+            <div class="es-item"><span class="es-val">65<span class="u">%</span></span><span class="es-name" data-ar="رطوبة" data-en="Humidity" data-fr="Humidité">Humidity</span></div>
+            <div class="es-item"><span class="es-val">18<span class="u">d</span></span><span class="es-name" data-ar="اليوم" data-en="Day" data-fr="Jour">Day</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec" id="contact">
+  <div class="container" style="text-align:center">
+    <h2 class="sr" data-ar="مقتنع بجودة Mr.Rooster؟" data-en="Convinced by <em>Mr.Rooster</em> Quality?" data-fr="Convaincu par la Qualité de <em>Mr.Rooster</em>?">Convinced by <em>Mr.Rooster</em> Quality?</h2>
+    <p class="sr" data-ar="اطلب منتجك الآن — بيض مخصب، كتكوت يوم، أو كتكوت شهر" data-en="Order your product now — fertilized eggs, day-old or month-old chicks" data-fr="Commandez maintenant — œufs fécondés, poussins d'un jour ou d'un mois">Order your product now — fertilized eggs, day-old or month-old chicks</p>
+    <div class="cta-btns sr">
+      <a href="services.html" class="btn-gold" data-ar="🛒 تصفح المنتجات" data-en="🛒 Browse Products" data-fr="🛒 Voir les Produits">🛒 Browse Products</a>
+      <a href="https://wa.me/212600000000" class="btn-out-w">💬 WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand-name">Mr.<span>Rooster</span></div>
+        <p class="foot-desc" data-ar="متخصصون في إنتاج البيض المخصب والكتاكيت. جودة لا تُنافَس منذ 2009." data-en="Specialists in fertilized eggs & free-range chicks. Unmatched quality since 2009." data-fr="Spécialisés en œufs fécondés et poussins. Qualité inégalée depuis 2009.">Specialists in fertilized eggs & free-range chicks. Unmatched quality since 2009.</p>
+      </div>
+      <div class="foot-col">
+        <h4 data-ar="الصفحات" data-en="Pages" data-fr="Pages">Pages</h4>
+        <ul>
+          <li><a href="index.html"    data-ar="الرئيسية"    data-en="Home"       data-fr="Accueil">Home</a></li>
+          <li><a href="services.html" data-ar="خدماتنا"     data-en="Services"   data-fr="Services">Services</a></li>
+          <li><a href="about.html"    data-ar="من نحن"      data-en="About Us"   data-fr="À propos">About Us</a></li>
+          <li><a href="process.html"  data-ar="طريقة العمل" data-en="Process"    data-fr="Processus">Process</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4 data-ar="المنتجات" data-en="Products" data-fr="Produits">Products</h4>
+        <ul>
+          <li><a href="services.html" data-ar="البيض المخصب"   data-en="Fertilized Eggs"  data-fr="Œufs Fécondés">Fertilized Eggs</a></li>
+          <li><a href="services.html" data-ar="كتكوت عمر يوم"  data-en="Day-Old Chicks"   data-fr="Poussins 1 Jour">Day-Old Chicks</a></li>
+          <li><a href="services.html" data-ar="كتكوت عمر شهر"  data-en="Month-Old Chicks" data-fr="Poussins 1 Mois">Month-Old Chicks</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4 data-ar="تواصل" data-en="Contact" data-fr="Contact">Contact</h4>
+        <ul>
+          <li><a href="tel:+212600000000">📞 +212 6XX XXX XXX</a></li>
+          <li><a href="https://wa.me/212600000000">💬 WhatsApp</a></li>
+          <li><a href="mailto:info@mrrooster.com">📧 info@mrrooster.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2024 Mr.Rooster — <span data-ar="جميع الحقوق محفوظة" data-en="All Rights Reserved" data-fr="Tous Droits Réservés">All Rights Reserved</span></span>
+      <span>🐓 ESP32 + Azure IoT Smart Farm</span>
+    </div>
+  </div>
+</footer>
+
+<!-- main.js first (shared lang engine) then process.js (panel logic) -->
+<script src="main.js"></script>
+<script src="process.js"></script>
+</body>
+</html>

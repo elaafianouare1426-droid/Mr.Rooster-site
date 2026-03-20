@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="html-root">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mr.Rooster — About Us</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Playfair+Display:wght@700;900&family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a class="brand" href="index.html">
+    <img src="1.png" class="brand-img" alt="Mr.Rooster" onerror="this.style.display='none';document.getElementById('bico').style.display='flex'">
+    <div class="brand-ico" id="bico" style="display:none">🐓</div>
+    <div>
+      <div class="brand-name">Mr.<span>Rooster</span></div>
+      <div class="brand-sub" id="nav-sub">Fertilized Eggs & Chicks</div>
+    </div>
+  </a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="index.html"               data-ar="الرئيسية"    data-en="Home"         data-fr="Accueil">Home</a></li>
+      <li><a href="services.html"            data-ar="خدماتنا"     data-en="Services"     data-fr="Services">Services</a></li>
+      <li><a href="about.html" class="active" data-ar="من نحن"     data-en="About Us"     data-fr="À propos">About Us</a></li>
+      <li><a href="process.html"             data-ar="طريقة العمل" data-en="Process"      data-fr="Processus">Process</a></li>
+      <li><a href="#contact" class="nav-cta" data-ar="اطلب الآن 🛒" data-en="Order Now 🛒" data-fr="Commander 🛒">Order Now 🛒</a></li>
+    </ul>
+    <div class="lang-sw" id="lang-sw">
+      <button class="lang-btn" onclick="toggleLang()">
+        <span id="cf">🇬🇧</span><span id="cl">EN</span><span class="lang-arrow">▼</span>
+      </button>
+      <div class="lang-drop" id="lang-drop">
+        <div class="lang-opt"        onclick="setLang('ar')" data-lang="ar">🇸🇦 &nbsp; العربية</div>
+        <div class="lang-opt active" onclick="setLang('en')" data-lang="en">🇬🇧 &nbsp; English</div>
+        <div class="lang-opt"        onclick="setLang('fr')" data-lang="fr">🇫🇷 &nbsp; Français</div>
+      </div>
+    </div>
+    <button class="mob-toggle" id="mob-toggle" onclick="toggleMob()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mob-menu" id="mob-menu">
+  <a href="index.html"    data-ar="🏠 الرئيسية"    data-en="🏠 Home"       data-fr="🏠 Accueil">🏠 Home</a>
+  <a href="services.html" data-ar="🛒 خدماتنا"     data-en="🛒 Services"   data-fr="🛒 Services">🛒 Services</a>
+  <a href="about.html"    data-ar="👥 من نحن"      data-en="👥 About Us"   data-fr="👥 À propos">👥 About Us</a>
+  <a href="process.html"  data-ar="⚙️ طريقة العمل" data-en="⚙️ Process"   data-fr="⚙️ Processus">⚙️ Process</a>
+  <a href="#contact" class="mob-cta" data-ar="اطلب الآن 🛒" data-en="Order Now 🛒" data-fr="Commander 🛒">Order Now 🛒</a>
+  <div class="mob-langs">
+    <button class="mob-lang-btn"        onclick="setLang('ar')">🇸🇦 AR</button>
+    <button class="mob-lang-btn active" onclick="setLang('en')">🇬🇧 EN</button>
+    <button class="mob-lang-btn"        onclick="setLang('fr')">🇫🇷 FR</button>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="ph-tag sr"><span class="ph-dot"></span><span data-ar="قصتنا" data-en="Our Story" data-fr="Notre Histoire">Our Story</span></div>
+  <h1 class="sr" data-ar="من نحن — Mr.Rooster" data-en="About <em>Mr.Rooster</em>" data-fr="À Propos de <em>Mr.Rooster</em>">About <em>Mr.Rooster</em></h1>
+  <p class="sr" data-ar="حيث الخبرة الفلاحية الأصيلة تلتقي بذكاء تقنية ESP32 وأنظمة IoT" data-en="Where traditional farming expertise meets the intelligence of ESP32 technology and modern IoT systems" data-fr="Où l'expertise agricole traditionnelle rencontre l'intelligence de la technologie ESP32 et des systèmes IoT">Where traditional farming expertise meets the intelligence of ESP32 technology and modern IoT systems</p>
+</div>
+
+<!-- STORY -->
+<section class="section">
+  <div class="container">
+    <div class="story-grid">
+
+      <div class="story-frame sr-l">
+        <div class="frame-box">
+          <div class="frame-emoji">🏡</div>
+          <div class="frame-hint" data-ar="[ ضع هنا صورة المزرعة ]" data-en="[ Place Farm Photo Here ]" data-fr="[ Placez la Photo de la Ferme ]">[ Place Farm Photo Here ]</div>
+        </div>
+        <div class="float-c fc1"><span class="fc-n">15+</span><span class="fc-t" data-ar="سنة خبرة" data-en="Years Exp." data-fr="Ans d'Exp.">Years Exp.</span></div>
+        <div class="float-c fc2"><span style="font-size:22px;display:block;margin-bottom:3px">🤖</span><span class="fc-t" style="color:var(--gold);font-weight:800">ESP32 IoT</span></div>
+      </div>
+
+      <div class="sr-r">
+        <div class="eyebrow" data-ar="رؤيتنا" data-en="Our Vision" data-fr="Notre Vision">Our Vision</div>
+        <h2 class="sec-title" data-ar="نجمع بين الأصالة والتكنولوجيا" data-en="Combining Tradition with <em>Technology</em>" data-fr="Allier Tradition et <em>Technologie</em>">Combining Tradition with <em>Technology</em></h2>
+        <p class="sec-desc" data-ar="بدأت رحلة Mr.Rooster من شغف حقيقي بعالم الدواجن. نحن مهندسو أنظمة نطور الفلاحة الرقمية، نجمع الخبرة الميدانية مع أنظمة ESP32 وAzure IoT لتحقيق أعلى نسب تفقيس." data-en="Mr.Rooster started from a genuine passion for poultry. We are systems engineers developing digital agriculture, combining field expertise with ESP32 and Azure IoT systems to achieve the highest hatching rates." data-fr="Mr.Rooster est né d'une passion pour la volaille. Nous sommes des ingénieurs développant l'agriculture numérique, combinant expertise terrain avec ESP32 et Azure IoT.">Mr.Rooster started from a genuine passion for poultry. We are systems engineers developing digital agriculture, combining field expertise with ESP32 and Azure IoT systems to achieve the highest hatching rates.</p>
+        <p class="sec-desc" style="margin-top:14px" data-ar="محاضننا مجهزة بوحدات ESP32 تقيس الحرارة والرطوبة وCO₂ لحظة بلحظة وترسل البيانات لـ Azure Cloud." data-en="Our incubators are equipped with ESP32 units that measure temperature, humidity and CO₂ in real-time, sending data to Azure Cloud for continuous monitoring and analysis." data-fr="Nos incubateurs ESP32 mesurent la température, l'humidité et le CO₂ en temps réel, envoyant les données à Azure Cloud.">Our incubators are equipped with ESP32 units that measure temperature, humidity and CO₂ in real-time, sending data to Azure Cloud for continuous monitoring and analysis.</p>
+        <div style="margin-top:28px">
+          <a href="services.html" class="btn-gold" data-ar="🛒 تصفح خدماتنا" data-en="🛒 Browse Services" data-fr="🛒 Voir nos Services">🛒 Browse Services</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stats-inner">
+    <div class="stat-item sr">                              <span class="stat-n">96%+</span><span class="stat-l" data-ar="نسبة التخصيب" data-en="Fertility Rate"    data-fr="Taux Fertilité">Fertility Rate</span></div>
+    <div class="stat-item sr" style="transition-delay:.1s"><span class="stat-n">50K+</span><span class="stat-l" data-ar="كتكوت شهرياً" data-en="Chicks/Month"     data-fr="Poussins/Mois">Chicks/Month</span></div>
+    <div class="stat-item sr" style="transition-delay:.2s"><span class="stat-n">15+</span> <span class="stat-l" data-ar="سنة خبرة"     data-en="Years Exp."      data-fr="Ans d'Exp.">Years Exp.</span></div>
+    <div class="stat-item sr" style="transition-delay:.3s"><span class="stat-n">12</span>  <span class="stat-l" data-ar="سلالة متوفرة" data-en="Breeds Available" data-fr="Races Disponibles">Breeds Available</span></div>
+  </div>
+</div>
+
+<!-- VALUES -->
+<section class="section">
+  <div class="container">
+    <div class="sec-head sr">
+      <div class="eyebrow" data-ar="قيمنا" data-en="Our Values" data-fr="Nos Valeurs">Our Values</div>
+      <h2 class="sec-title" data-ar="ما يُعرّفنا ويُميّزنا" data-en="What <em>Defines Us</em>" data-fr="Ce Qui <em>Nous Définit</em>">What <em>Defines Us</em></h2>
+    </div>
+    <div class="vision-grid">
+      <div class="v-card sr" style="transition-delay:.0s">
+        <div class="v-ico">🎯</div>
+        <h3 data-ar="الجودة فوق كل شيء" data-en="Quality Above All" data-fr="La Qualité Avant Tout">Quality Above All</h3>
+        <p  data-ar="كل بيضة وكتكوت يمر بفحص دقيق قبل التسليم. لا تنازل عن الجودة." data-en="Every egg and chick undergoes precise inspection before delivery. No compromise on quality." data-fr="Chaque œuf et poussin passe une inspection précise avant livraison. Aucun compromis.">Every egg and chick undergoes precise inspection before delivery. No compromise on quality.</p>
+      </div>
+      <div class="v-card sr" style="transition-delay:.1s">
+        <div class="v-ico">💻</div>
+        <h3 data-ar="التقنية في خدمة الطبيعة" data-en="Technology Serving Nature" data-fr="Technologie & Nature">Technology Serving Nature</h3>
+        <p  data-ar="نستخدم ESP32 وAzure لفهم الطبيعة بعمق وحماية الكائنات الحية." data-en="We use ESP32 and Azure to understand nature more deeply and protect living creatures." data-fr="Nous utilisons ESP32 et Azure pour mieux comprendre la nature et protéger les êtres vivants.">We use ESP32 and Azure to understand nature more deeply and protect living creatures.</p>
+      </div>
+      <div class="v-card sr" style="transition-delay:.2s">
+        <div class="v-ico">🤝</div>
+        <h3 data-ar="الشراكة الحقيقية" data-en="True Partnership" data-fr="Vrai Partenariat">True Partnership</h3>
+        <p  data-ar="نبني علاقات طويلة الأمد مع عملائنا. نجاحهم هو نجاحنا." data-en="We build long-term relationships with our clients. Their success is our success." data-fr="Nous construisons des relations durables. Leur succès est notre succès.">We build long-term relationships with our clients. Their success is our success.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE + TECH -->
+<section class="section-alt">
+  <div class="container">
+    <div class="tl-grid">
+
+      <div class="sr-l">
+        <div class="eyebrow" data-ar="مسيرتنا" data-en="Our Journey" data-fr="Notre Parcours">Our Journey</div>
+        <h2 class="sec-title" data-ar="رحلة النمو" data-en="Journey of <em>Growth</em>" data-fr="Voyage de <em>Croissance</em>">Journey of <em>Growth</em></h2>
+        <div class="tl-list" style="margin-top:36px">
+          <div class="tl-item">
+            <div class="tl-dot">🌱</div>
+            <div><div class="tl-year">2009</div><div class="tl-title" data-ar="البداية المتواضعة" data-en="Humble Beginnings" data-fr="Débuts Modestes">Humble Beginnings</div><div class="tl-desc" data-ar="مزرعة صغيرة بخبرة فلاحية خالصة وحلم كبير." data-en="A small farm with pure farming expertise and a big dream to develop digital poultry production." data-fr="Une petite ferme avec expertise agricole et un grand rêve.">A small farm with pure farming expertise and a big dream to develop digital poultry production.</div></div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot">🔬</div>
+            <div><div class="tl-year">2015</div><div class="tl-title" data-ar="دخول التقنية" data-en="Technology Entry" data-fr="Entrée Technologie">Technology Entry</div><div class="tl-desc" data-ar="أول محضنة رقمية. نسبة التفقيس: من 72% إلى 88%." data-en="First digital incubator. Hatching rate jumped from 72% to 88%." data-fr="Premier incubateur numérique. Taux d'éclosion: 72% à 88%.">First digital incubator. Hatching rate jumped from 72% to 88%.</div></div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot">🤖</div>
+            <div><div class="tl-year">2020</div><div class="tl-title" data-ar="نظام ESP32+Azure" data-en="ESP32+Azure System" data-fr="Système ESP32+Azure">ESP32+Azure System</div><div class="tl-desc" data-ar="ESP32 مع Azure IoT. نسبة التفقيس: 96%+." data-en="ESP32 with Azure IoT integration. Hatching rate reached 96%+." data-fr="ESP32 avec Azure IoT. Taux d'éclosion: 96%+.">ESP32 with Azure IoT integration. Hatching rate reached 96%+.</div></div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot">🚀</div>
+            <div><div class="tl-year">2024</div><div class="tl-title" data-ar="Mr.Rooster اليوم" data-en="Mr.Rooster Today" data-fr="Mr.Rooster Aujourd'hui">Mr.Rooster Today</div><div class="tl-desc" data-ar="+50,000 كتكوت شهرياً، 12 سلالة حرة." data-en="+50,000 chicks monthly, 12 free-range breeds, full regional distribution." data-fr="+50 000 poussins/mois, 12 races libres, distribution régionale.">+50,000 chicks monthly, 12 free-range breeds, full regional distribution.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sr-r">
+        <div class="eyebrow" data-ar="التقنية المستخدمة" data-en="Technology Stack" data-fr="Technologies Utilisées">Technology Stack</div>
+        <h2 class="sec-title" data-ar="الأنظمة الذكية" data-en="Smart <em>Systems</em>" data-fr="Systèmes <em>Intelligents</em>">Smart <em>Systems</em></h2>
+        <p class="sec-desc" style="margin-bottom:24px" data-ar="كل محضنة مزودة بحزمة تقنية متكاملة تعمل 24/7 مع مراقبة حية عبر Azure." data-en="Every incubator is equipped with a complete tech stack operating 24/7 with real-time Azure monitoring." data-fr="Chaque incubateur est équipé d'une stack technologique complète fonctionnant 24h/24 avec surveillance Azure.">Every incubator is equipped with a complete tech stack operating 24/7 with real-time Azure monitoring.</p>
+        <div class="tech-grid">
+          <div class="tech-pill"><div class="tp-ico">🔌</div><div><div class="tp-title">ESP32 MCU</div>         <div class="tp-desc" data-ar="تحكم رقمي — 37.8°C / 65% رطوبة" data-en="Control — 37.8°C / 65% RH"         data-fr="Contrôle — 37.8°C / 65% HR">Control — 37.8°C / 65% RH</div></div></div>
+          <div class="tech-pill"><div class="tp-ico">☁️</div><div><div class="tp-title">Azure IoT Hub</div>    <div class="tp-desc" data-ar="مراقبة حية وتحليل البيانات"        data-en="Live monitoring & data analytics" data-fr="Surveillance & analytics en direct">Live monitoring & data analytics</div></div></div>
+          <div class="tech-pill"><div class="tp-ico">🌡️</div><div><div class="tp-title">DHT22 + MQ Sensors</div><div class="tp-desc" data-ar="قياس الحرارة والرطوبة وCO₂"        data-en="Temp, humidity & CO₂ sensors"      data-fr="Capteurs temp., humidité & CO₂">Temp, humidity & CO₂ sensors</div></div></div>
+          <div class="tech-pill"><div class="tp-ico">📡</div><div><div class="tp-title">UV Candling</div>      <div class="tp-desc" data-ar="فحص كل بيضة بالأشعة"              data-en="Laser light egg inspection"        data-fr="Inspection laser des œufs">Laser light egg inspection</div></div></div>
+          <div class="tech-pill"><div class="tp-ico">🔄</div><div><div class="tp-title">Auto Turner</div>     <div class="tp-desc" data-ar="تقليب تلقائي كل ساعتين بزاوية 45°" data-en="Auto turning every 2h at 45°"     data-fr="Retournement auto toutes 2h">Auto turning every 2h at 45°</div></div></div>
+          <div class="tech-pill"><div class="tp-ico">📱</div><div><div class="tp-title">Mobile Dashboard</div><div class="tp-desc" data-ar="تنبيهات وتحكم عن بُعد"            data-en="Real-time alerts & remote control" data-fr="Alertes & contrôle à distance">Real-time alerts & remote control</div></div></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section">
+  <div class="container">
+    <div class="sec-head sr">
+      <div class="eyebrow" data-ar="الفريق" data-en="The Team" data-fr="L'Équipe">The Team</div>
+      <h2 class="sec-title" data-ar="العقول وراء Mr.Rooster" data-en="The Minds Behind <em>Mr.Rooster</em>" data-fr="Les Esprits Derrière <em>Mr.Rooster</em>">The Minds Behind <em>Mr.Rooster</em></h2>
+    </div>
+    <div class="team-grid">
+      <div class="team-card sr" style="transition-delay:.0s">
+        <div class="team-avatar">👨‍🌾</div>
+        <div class="team-body">
+          <div class="team-name" data-ar="محمد — المؤسس"      data-en="Mohammed — Founder"       data-fr="Mohammed — Fondateur">Mohammed — Founder</div>
+          <div class="team-role" data-ar="مدير المزرعة والرؤية" data-en="Farm Director & Vision"   data-fr="Directeur Ferme & Vision">Farm Director & Vision</div>
+          <div class="team-bio"  data-ar="خبرة 15 عاماً في تربية الدواجن وسلالات حرة. يجمع المعرفة الميدانية مع التفكير التقني." data-en="15 years of poultry farming experience. Combines field knowledge with technical thinking and digital systems vision." data-fr="15 ans d'expérience avicole. Combine la connaissance terrain avec la pensée technique.">15 years of poultry farming experience. Combines field knowledge with technical thinking and digital systems vision.</div>
+        </div>
+      </div>
+      <div class="team-card sr" style="transition-delay:.12s">
+        <div class="team-avatar">👨‍⚕️</div>
+        <div class="team-body">
+          <div class="team-name" data-ar="د. خالد — البيطري"    data-en="Dr. Khalid — Veterinarian" data-fr="Dr. Khalid — Vétérinaire">Dr. Khalid — Veterinarian</div>
+          <div class="team-role" data-ar="المشرف الصحي الرئيسي" data-en="Chief Health Supervisor"  data-fr="Superviseur Santé Principal">Chief Health Supervisor</div>
+          <div class="team-bio"  data-ar="دكتوراه في الطب البيطري. يشرف على كل مرحلة إنتاج." data-en="PhD in Veterinary Medicine. Oversees every production phase to ensure the highest health standards." data-fr="Doctorat en médecine vétérinaire. Supervise chaque phase de production.">PhD in Veterinary Medicine. Oversees every production phase to ensure the highest health standards.</div>
+        </div>
+      </div>
+      <div class="team-card sr" style="transition-delay:.24s">
+        <div class="team-avatar">👨‍💻</div>
+        <div class="team-body">
+          <div class="team-name" data-ar="أحمد — مهندس IoT"       data-en="Ahmed — IoT Engineer"      data-fr="Ahmed — Ingénieur IoT">Ahmed — IoT Engineer</div>
+          <div class="team-role" data-ar="مطور أنظمة ESP32+Azure" data-en="ESP32 & Azure Systems Dev" data-fr="Développeur ESP32 & Azure">ESP32 & Azure Systems Dev</div>
+          <div class="team-bio"  data-ar="مهندس إلكترونيات. يبني ويدير أنظمة التحكم الذكية في المحاضن عبر Azure Cloud." data-en="Electronics engineer. Builds and manages smart control systems for incubators integrated with Azure Cloud." data-fr="Ingénieur électronique. Construit les systèmes de contrôle intégrés à Azure Cloud.">Electronics engineer. Builds and manages smart control systems for incubators integrated with Azure Cloud.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec" id="contact">
+  <div class="container" style="text-align:center">
+    <h2 class="sr" data-ar="تواصل مع Mr.Rooster" data-en="Get in Touch with <em>Mr.Rooster</em>" data-fr="Contactez <em>Mr.Rooster</em>">Get in Touch with <em>Mr.Rooster</em></h2>
+    <p class="sr" data-ar="فريقنا جاهز للإجابة على كل استفساراتك" data-en="Our team is ready to answer all your questions and help with your project" data-fr="Notre équipe est prête à répondre à toutes vos questions et vous aider">Our team is ready to answer all your questions and help with your project</p>
+    <div class="cta-btns sr">
+      <a href="tel:+212600000000" class="btn-gold">📞 <span data-ar="اتصل بنا" data-en="Call Us" data-fr="Appelez-Nous">Call Us</span></a>
+      <a href="services.html" class="btn-out-w" data-ar="🛒 تصفح الخدمات" data-en="🛒 Browse Services" data-fr="🛒 Voir les Services">🛒 Browse Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand-name">Mr.<span>Rooster</span></div>
+        <p class="foot-desc" data-ar="متخصصون في إنتاج البيض المخصب والكتاكيت. جودة لا تُنافَس منذ 2009." data-en="Specialists in fertilized eggs & free-range chicks. Unmatched quality since 2009." data-fr="Spécialisés en œufs fécondés et poussins. Qualité inégalée depuis 2009.">Specialists in fertilized eggs & free-range chicks. Unmatched quality since 2009.</p>
+      </div>
+      <div class="foot-col">
+        <h4 data-ar="الصفحات" data-en="Pages" data-fr="Pages">Pages</h4>
+        <ul>
+          <li><a href="index.html"    data-ar="الرئيسية"    data-en="Home"       data-fr="Accueil">Home</a></li>
+          <li><a href="services.html" data-ar="خدماتنا"     data-en="Services"   data-fr="Services">Services</a></li>
+          <li><a href="about.html"    data-ar="من نحن"      data-en="About Us"   data-fr="À propos">About Us</a></li>
+          <li><a href="process.html"  data-ar="طريقة العمل" data-en="Process"    data-fr="Processus">Process</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4 data-ar="المنتجات" data-en="Products" data-fr="Produits">Products</h4>
+        <ul>
+          <li><a href="services.html" data-ar="البيض المخصب"   data-en="Fertilized Eggs"  data-fr="Œufs Fécondés">Fertilized Eggs</a></li>
+          <li><a href="services.html" data-ar="كتكوت عمر يوم"  data-en="Day-Old Chicks"   data-fr="Poussins 1 Jour">Day-Old Chicks</a></li>
+          <li><a href="services.html" data-ar="كتكوت عمر شهر"  data-en="Month-Old Chicks" data-fr="Poussins 1 Mois">Month-Old Chicks</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4 data-ar="تواصل" data-en="Contact" data-fr="Contact">Contact</h4>
+        <ul>
+          <li><a href="tel:+212600000000">📞 +212 6XX XXX XXX</a></li>
+          <li><a href="https://wa.me/212600000000">💬 WhatsApp</a></li>
+          <li><a href="mailto:info@mrrooster.com">📧 info@mrrooster.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2024 Mr.Rooster — <span data-ar="جميع الحقوق محفوظة" data-en="All Rights Reserved" data-fr="Tous Droits Réservés">All Rights Reserved</span></span>
+      <span>🐓 ESP32 + Azure IoT Smart Farm</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

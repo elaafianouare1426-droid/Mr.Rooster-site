@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="html-root">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mr.Rooster — Home</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Playfair+Display:wght@700;900&family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a class="brand" href="index.html">
+    <img src="1.png" class="brand-img" alt="Mr.Rooster" onerror="this.style.display='none';document.getElementById('bico').style.display='flex'">
+    <div class="brand-ico" id="bico" style="display:none">🐓</div>
+    <div>
+      <div class="brand-name">Mr.<span>Rooster</span></div>
+      <div class="brand-sub" id="nav-sub">Fertilized Eggs & Chicks</div>
+    </div>
+  </a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="index.html"    class="active" data-ar="الرئيسية"    data-en="Home"         data-fr="Accueil">Home</a></li>
+      <li><a href="services.html"               data-ar="خدماتنا"     data-en="Services"     data-fr="Services">Services</a></li>
+      <li><a href="about.html"                  data-ar="من نحن"      data-en="About Us"     data-fr="À propos">About Us</a></li>
+      <li><a href="process.html"                data-ar="طريقة العمل" data-en="Process"      data-fr="Processus">Process</a></li>
+      <li><a href="#contact" class="nav-cta"    data-ar="اطلب الآن 🛒" data-en="Order Now 🛒" data-fr="Commander 🛒">Order Now 🛒</a></li>
+    </ul>
+    <div class="lang-sw" id="lang-sw">
+      <button class="lang-btn" onclick="toggleLang()">
+        <span id="cf">🇬🇧</span><span id="cl">EN</span><span class="lang-arrow">▼</span>
+      </button>
+      <div class="lang-drop" id="lang-drop">
+        <div class="lang-opt"        onclick="setLang('ar')" data-lang="ar">🇸🇦 &nbsp; العربية</div>
+        <div class="lang-opt active" onclick="setLang('en')" data-lang="en">🇬🇧 &nbsp; English</div>
+        <div class="lang-opt"        onclick="setLang('fr')" data-lang="fr">🇫🇷 &nbsp; Français</div>
+      </div>
+    </div>
+    <button class="mob-toggle" id="mob-toggle" onclick="toggleMob()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mob-menu" id="mob-menu">
+  <a href="index.html"    data-ar="🏠 الرئيسية"    data-en="🏠 Home"       data-fr="🏠 Accueil">🏠 Home</a>
+  <a href="services.html" data-ar="🛒 خدماتنا"     data-en="🛒 Services"   data-fr="🛒 Services">🛒 Services</a>
+  <a href="about.html"    data-ar="👥 من نحن"      data-en="👥 About Us"   data-fr="👥 À propos">👥 About Us</a>
+  <a href="process.html"  data-ar="⚙️ طريقة العمل" data-en="⚙️ Process"   data-fr="⚙️ Processus">⚙️ Process</a>
+  <a href="#contact" class="mob-cta" data-ar="اطلب الآن 🛒" data-en="Order Now 🛒" data-fr="Commander 🛒">Order Now 🛒</a>
+  <div class="mob-langs">
+    <button class="mob-lang-btn"        onclick="setLang('ar')">🇸🇦 AR</button>
+    <button class="mob-lang-btn active" onclick="setLang('en')">🇬🇧 EN</button>
+    <button class="mob-lang-btn"        onclick="setLang('fr')">🇫🇷 FR</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-blob"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-tag sr"><span class="hero-dot"></span><span data-ar="مزرعة ذكية — IoT & Azure" data-en="Smart Farm — IoT & Azure" data-fr="Ferme Intelligente — IoT & Azure">Smart Farm — IoT & Azure</span></div>
+      <h1 class="sr"><em>Mr.Rooster</em><span class="sub" data-ar="جودة لا تُنافَس" data-en="Unmatched Quality" data-fr="Qualité Inégalée">Unmatched Quality</span></h1>
+      <p class="hero-desc sr" data-ar="متخصصون في إنتاج البيض المخصب وكتاكيت السلالات الحرة بعمر يوم وشهر.
+       نجمع الخبرة الفلاحية الأصيلة مع تقنية ESP32 وAzure IoT لأعلى نسب تفقيس."
+        data-en="Specialists in fertilized eggs and free-range chicks aged one day and one month. 
+        We combine authentic farming expertise with ESP32 and Azure IoT for the highest hatching rates." 
+        data-fr="Spécialisés dans les œufs fécondés et les poussins d'un jour et d'un mois. Nous combinons l'expertise agricole avec ESP32 et Azure IoT."
+        >Specialists in fertilized eggs and free-range chicks aged one day and one month.
+         We combine authentic farming expertise with ESP32 and Azure IoT for the highest hatching rates.</p>
+      <div class="hero-btns sr">
+        <a href="services.html" class="btn-gold" data-ar="🛒 تصفح المنتجات" data-en="🛒 Browse Products" data-fr="🛒 Voir les Produits">🛒 Browse Products</a>
+        <a href="about.html"    class="btn-out"  data-ar="👥 تعرف علينا"   data-en="👥 About Us"      data-fr="👥 Qui Sommes-Nous">👥 About Us</a>
+      </div>
+    </div>
+    <div class="hero-cards sr-r">
+      <a href="services.html" class="prod-card">
+        <div class="pc-ico">🥚</div>
+        <div style="flex:1"><div class="pc-title" data-ar="البيض المخصب"   data-en="Fertilized Eggs"  data-fr="Œufs Fécondés">Fertilized Eggs</div><div class="pc-desc" data-ar="+96% تخصيب · Candling · شهادات" data-en="+96% fertility · Candling · Vet certs" data-fr="+96% fertilité · Candling · Certs">+96% fertility · Candling · Vet certs</div></div>
+        <span class="pc-badge bg"  data-ar="متوفر" data-en="Available" data-fr="Disponible">Available</span>
+      </a>
+      <a href="services.html" class="prod-card">
+        <div class="pc-ico">🐣</div>
+        <div style="flex:1"><div class="pc-title" data-ar="كتكوت — عمر يوم" data-en="Day-Old Chicks"   data-fr="Poussins — 1 Jour">Day-Old Chicks</div><div class="pc-desc" data-ar="سلالات حرة · مطعم · 12 ساعة" data-en="Free-range · Vaccinated · 12h" data-fr="Races libres · Vacciné · 12h">Free-range · Vaccinated · 12h</div></div>
+        <span class="pc-badge bgr" data-ar="يومي" data-en="Daily" data-fr="Quotidien">Daily</span>
+      </a>
+      <a href="services.html" class="prod-card">
+        <div class="pc-ico">🐔</div>
+        <div style="flex:1"><div class="pc-title" data-ar="كتكوت — عمر شهر" data-en="Month-Old Chicks" data-fr="Poussins — 1 Mois">Month-Old Chicks</div><div class="pc-desc" data-ar="اجتاز الاستارتر · قوي · جاهز" data-en="Past starter · Strong · Ready" data-fr="Phase starter · Fort · Prêt">Past starter · Strong · Ready</div></div>
+        <span class="pc-badge bb"  data-ar="شهري" data-en="Monthly" data-fr="Mensuel">Monthly</span>
+      </a>
+      <div class="trust-row">
+        <div class="trust-item"><div class="trust-ico">✅</div><span data-ar="شهادات بيطرية" data-en="Vet Certified" data-fr="Certifié Vét.">Vet Certified</span></div>
+        <div class="trust-item"><div class="trust-ico">🚚</div><span data-ar="توصيل سريع" data-en="Fast Delivery" data-fr="Livraison Rapide">Fast Delivery</span></div>
+        <div class="trust-item"><div class="trust-ico">🔬</div><span>ESP32 IoT</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stats-inner">
+    <div class="stat-item sr">                              <span class="stat-n">96%+</span><span class="stat-l" data-ar="نسبة التخصيب" data-en="Fertility Rate"    data-fr="Taux Fertilité">Fertility Rate</span></div>
+    <div class="stat-item sr" style="transition-delay:.1s"><span class="stat-n">50K+</span><span class="stat-l" data-ar="كتكوت شهرياً" data-en="Chicks/Month"     data-fr="Poussins/Mois">Chicks/Month</span></div>
+    <div class="stat-item sr" style="transition-delay:.2s"><span class="stat-n">15+</span> <span class="stat-l" data-ar="سنة خبرة"     data-en="Years Exp."      data-fr="Ans d'Exp.">Years Exp.</span></div>
+    <div class="stat-item sr" style="transition-delay:.3s"><span class="stat-n">12</span>  <span class="stat-l" data-ar="سلالة متوفرة" data-en="Breeds Available" data-fr="Races Disponibles">Breeds Available</span></div>
+  </div>
+</div>
+
+<!-- SERVICES PREVIEW -->
+<section class="section">
+  <div class="container">
+    <div class="sec-head sr">
+      <div class="eyebrow" data-ar="منتجاتنا" data-en="Our Products" data-fr="Nos Produits">Our Products</div>
+      <h2 class="sec-title" data-ar="كل ما تحتاجه في مكان واحد" data-en="Everything You Need <em>In One Place</em>" data-fr="Tout Ce Dont Vous Avez Besoin <em>En Un Endroit</em>">Everything You Need <em>In One Place</em></h2>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card sr" style="transition-delay:.0s">
+        <div class="svc-ico">🥚</div>
+        <span class="svc-tag" data-ar="الأكثر طلباً" data-en="Best Seller" data-fr="Plus Vendu">Best Seller</span>
+        <h3 data-ar="البيض المخصب"   data-en="Fertilized Eggs"  data-fr="Œufs Fécondés">Fertilized Eggs</h3>
+        <p  data-ar="بيض مخصب من أمهات مختارة بنسبة تخصيب تفوق 96% مع فحص Candling لكل بيضة." data-en="Fertilized eggs from selected hens with over 96% fertility rate and Candling check for each egg." data-fr="Œufs fécondés avec taux >96% et contrôle Candling pour chaque œuf.">Fertilized eggs from selected hens with over 96% fertility rate and Candling check for each egg.</p>
+        <a href="services.html" class="btn-svc" data-ar="🛒 اطلب الآن" data-en="🛒 Order Now" data-fr="🛒 Commander">🛒 Order Now</a>
+      </div>
+      <div class="svc-card sr" style="transition-delay:.12s">
+        <div class="svc-ico">🐣</div>
+        <span class="svc-tag" data-ar="يومي" data-en="Daily" data-fr="Quotidien">Daily</span>
+        <h3 data-ar="كتكوت عمر يوم" data-en="Day-Old Chicks"   data-fr="Poussins 1 Jour">Day-Old Chicks</h3>
+        <p  data-ar="كتاكيت طازجة من يوم الفقس، مطعمة وبصحة ممتازة، تُسلَّم خلال 12 ساعة." data-en="Fresh day-old chicks, vaccinated and in excellent health, delivered within 12 hours of hatching." data-fr="Poussins d'un jour frais, vaccinés, livrés dans les 12 heures.">Fresh day-old chicks, vaccinated and in excellent health, delivered within 12 hours of hatching.</p>
+        <a href="services.html" class="btn-svc" data-ar="🛒 اطلب الآن" data-en="🛒 Order Now" data-fr="🛒 Commander">🛒 Order Now</a>
+      </div>
+      <div class="svc-card sr" style="transition-delay:.24s">
+        <div class="svc-ico">🐔</div>
+        <span class="svc-tag" data-ar="شهري" data-en="Monthly" data-fr="Mensuel">Monthly</span>
+        <h3 data-ar="كتكوت عمر شهر" data-en="Month-Old Chicks" data-fr="Poussins 1 Mois">Month-Old Chicks</h3>
+        <p  data-ar="اجتازت مرحلة الاستارتر الحساسة. أقوى وأكثر مقاومة، جاهزة للتربية الفورية." data-en="Past the critical starter phase. Stronger and more resistant, ready for immediate raising." data-fr="Passé la phase critique. Plus forts et résistants, prêts pour l'élevage immédiat.">Past the critical starter phase. Stronger and more resistant, ready for immediate raising.</p>
+        <a href="services.html" class="btn-svc" data-ar="🛒 اطلب الآن" data-en="🛒 Order Now" data-fr="🛒 Commander">🛒 Order Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT PREVIEW -->
+<section class="section-alt">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-frame sr-l">
+        <div class="frame-box">
+          <div class="frame-emoji">🏡</div>
+          <div class="frame-hint" data-ar="[ صورة المزرعة ]" data-en="[ Farm Photo ]" data-fr="[ Photo Ferme ]">[ Farm Photo ]</div>
+        </div>
+        <div class="float-c fc1"><span class="fc-n">96%</span><span class="fc-t" data-ar="نسبة التخصيب" data-en="Fertility" data-fr="Fertilité">Fertility</span></div>
+        <div class="float-c fc2"><span style="font-size:20px;display:block;margin-bottom:3px">🤖</span><span class="fc-t" style="color:var(--gold);font-weight:800">ESP32 IoT</span></div>
+      </div>
+      <div class="sr-r">
+        <div class="eyebrow" data-ar="من نحن" data-en="About Us" data-fr="Qui Sommes-Nous">About Us</div>
+        <h2 class="sec-title" data-ar="الخبرة الفلاحية + الذكاء الرقمي" data-en="Farming Expertise + <em>Digital Intelligence</em>" data-fr="Expertise Agricole + <em>Intelligence Numérique</em>">Farming Expertise + <em>Digital Intelligence</em></h2>
+        <p class="sec-desc" style="margin-bottom:22px" data-ar="منذ 15 عاماً ونحن نربط الحكمة الفلاحية التقليدية بأحدث تقنيات الاستشعار الرقمية. محاضننا مجهزة بـ ESP32 وAzure IoT تضبط الحرارة والرطوبة تلقائياً 24/7." data-en="For 15 years we have connected traditional farming wisdom with the latest digital technologies. Our incubators equipped with ESP32 and Azure IoT control temperature and humidity automatically 24/7." data-fr="Depuis 15 ans, nous connectons la sagesse agricole aux dernières technologies. ESP32 et Azure IoT contrôlent automatiquement la température et l'humidité 24/7.">For 15 years we have connected traditional farming wisdom with the latest digital technologies. Our incubators equipped with ESP32 and Azure IoT control temperature and humidity automatically 24/7.</p>
+        <div class="tech-pills">
+          <div class="tech-pill"><div class="tp-ico">🔌</div><div><div class="tp-title">ESP32</div>       <div class="tp-desc" data-ar="تحكم رقمي دقيق" data-en="Precise digital control" data-fr="Contrôle précis">Precise digital control</div></div></div>
+          <div class="tech-pill"><div class="tp-ico">☁️</div><div><div class="tp-title">Azure IoT</div>   <div class="tp-desc" data-ar="مراقبة حية"      data-en="Live monitoring"       data-fr="Surveillance live">Live monitoring</div></div></div>
+          <div class="tech-pill"><div class="tp-ico">📡</div><div><div class="tp-title">UV Candling</div> <div class="tp-desc" data-ar="فحص كل بيضة"   data-en="Every egg checked"    data-fr="Chaque œuf vérifié">Every egg checked</div></div></div>
+          <div class="tech-pill"><div class="tp-ico">📱</div><div><div class="tp-title">Dashboard</div>   <div class="tp-desc" data-ar="تحكم عن بُعد"   data-en="Remote control"       data-fr="Contrôle à distance">Remote control</div></div></div>
+        </div>
+        <a href="about.html" class="btn-gold" data-ar="تعرف علينا أكثر ←" data-en="Learn More →" data-fr="En Savoir Plus →">Learn More →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS PREVIEW -->
+<section class="section">
+  <div class="container">
+    <div class="sec-head sr">
+      <div class="eyebrow" data-ar="⚙️ طريقة العمل" data-en="⚙️ Our Process" data-fr="⚙️ Notre Processus">⚙️ Our Process</div>
+      <h2 class="sec-title" data-ar="من البيضة إلى الكتكوت" data-en="From Egg <em>To Chick</em>" data-fr="De l'Œuf <em>Au Poussin</em>">From Egg <em>To Chick</em></h2>
+    </div>
+    <div class="proc-steps">
+      <div class="proc-step sr" style="transition-delay:.0s"><div class="proc-c">📦<span class="pn">1</span></div><h4 data-ar="استلام البيض"   data-en="Egg Reception"  data-fr="Réception">Egg Reception</h4>  <p data-ar="فرز حسب الجودة" data-en="Sort by quality" data-fr="Tri qualité">Sort by quality</p><span class="proc-chip">Manual</span></div>
+      <div class="proc-step sr" style="transition-delay:.1s"><div class="proc-c">🔦<span class="pn">2</span></div><h4 data-ar="فحص Candling"   data-en="Candling"       data-fr="Candling">Candling</h4>       <p data-ar="كشف غير المخصب" data-en="Detect unfert." data-fr="Détecter">Detect unfert.</p><span class="proc-chip">UV Light</span></div>
+      <div class="proc-step sr" style="transition-delay:.2s"><div class="proc-c">🌡️<span class="pn">3</span></div><h4 data-ar="المحضنة الذكية" data-en="Smart Incubator" data-fr="Incubateur">Smart Incubator</h4><p>37.8°C · 65%</p><span class="proc-chip">ESP32+Azure</span></div>
+      <div class="proc-step sr" style="transition-delay:.3s"><div class="proc-c">🔄<span class="pn">4</span></div><h4 data-ar="تقليب آلي"      data-en="Auto Turning"   data-fr="Retournement">Auto Turning</h4>  <p data-ar="كل ساعتين"      data-en="Every 2 hours"  data-fr="Toutes 2h">Every 2 hours</p><span class="proc-chip">Auto</span></div>
+      <div class="proc-step sr" style="transition-delay:.4s"><div class="proc-c">🐣<span class="pn">5</span></div><h4 data-ar="الفقس والتسليم" data-en="Hatch & Deliver" data-fr="Éclosion">Hatch & Deliver</h4><p data-ar="12 ساعة"         data-en="12h delivery"   data-fr="Livraison 12h">12h delivery</p><span class="proc-chip">Day 21</span></div>
+    </div>
+    <div style="text-align:center;margin-top:44px" class="sr">
+      <a href="process.html" class="btn-out" data-ar="⚙️ شاهد العملية" data-en="⚙️ See Full Process" data-fr="⚙️ Voir le Processus">⚙️ See Full Process</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section-alt">
+  <div class="container">
+    <div class="sec-head sr">
+      <div class="eyebrow" data-ar="لماذا نحن" data-en="Why Us" data-fr="Pourquoi Nous">Why Us</div>
+      <h2 class="sec-title" data-ar="ما يجعلنا الخيار الأول" data-en="What Makes Us <em>The First Choice</em>" data-fr="Ce Qui Nous Rend <em>Le Premier Choix</em>">What Makes Us <em>The First Choice</em></h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card sr" style="transition-delay:.0s"><div class="why-ico">🎯</div><h3 data-ar="جودة مضمونة 100%"  data-en="100% Quality"          data-fr="Qualité 100%">100% Quality</h3>        <p data-ar="كل بيضة وكتكوت يمر بفحص دقيق."   data-en="Every egg and chick undergoes precise inspection before delivery."    data-fr="Chaque œuf et poussin passe une inspection précise avant livraison.">Every egg and chick undergoes precise inspection before delivery.</p></div>
+      <div class="why-card sr" style="transition-delay:.1s"><div class="why-ico">🔬</div><h3 data-ar="تقنية ESP32+Azure"  data-en="ESP32+Azure Tech"       data-fr="Technologie ESP32">ESP32+Azure Tech</h3>    <p data-ar="محاضن ذكية تتحكم فيها أنظمة رقمية 24/7." data-en="Smart incubators controlled by precise digital systems 24/7."        data-fr="Incubateurs intelligents contrôlés numériquement 24h/24.">Smart incubators controlled by precise digital systems 24/7.</p></div>
+      <div class="why-card sr" style="transition-delay:.2s"><div class="why-ico">🚚</div><h3 data-ar="توصيل 12 ساعة"    data-en="12-Hour Delivery"       data-fr="Livraison 12h">12-Hour Delivery</h3>    <p data-ar="الكتاكيت تُسلَّم خلال 12 ساعة من الفقس." data-en="Chicks delivered within 12 hours of hatching in the best condition." data-fr="Poussins livrés dans les 12 heures suivant l'éclosion.">Chicks delivered within 12 hours of hatching in the best condition.</p></div>
+      <div class="why-card sr" style="transition-delay:.3s"><div class="why-ico">📜</div><h3 data-ar="شهادات معتمدة"    data-en="Certified Docs"          data-fr="Docs Certifiés">Certified Docs</h3>      <p data-ar="كل دفعة مرفقة بشهادة صحية بيطرية."  data-en="Every batch comes with a certified veterinary health certificate."   data-fr="Chaque lot accompagné d'un certificat vétérinaire certifié.">Every batch comes with a certified veterinary health certificate.</p></div>
+      <div class="why-card sr" style="transition-delay:.4s"><div class="why-ico">💰</div><h3 data-ar="أسعار تنافسية"    data-en="Competitive Prices"      data-fr="Prix Compétitifs">Competitive Prices</h3>  <p data-ar="أفضل جودة بأعدل الأسعار."             data-en="Best quality at fairest prices with discounts on large quantities."  data-fr="Meilleure qualité aux prix les plus justes avec réductions.">Best quality at fairest prices with discounts on large quantities.</p></div>
+      <div class="why-card sr" style="transition-delay:.5s"><div class="why-ico">🤝</div><h3 data-ar="دعم فني 24/7"      data-en="24/7 Support"            data-fr="Support 24/7">24/7 Support</h3>         <p data-ar="فريقنا متاح دائماً لمساعدتك."        data-en="Our team is always available to answer your questions and help you." data-fr="Notre équipe est toujours disponible pour répondre à vos questions.">Our team is always available to answer your questions and help you.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec" id="contact">
+  <div class="container" style="text-align:center">
+    <h2 class="sr"><span data-ar="جاهز تبدأ مع" data-en="Ready to Start with" data-fr="Prêt à Commencer avec">Ready to Start with</span> <em>Mr.Rooster</em>?</h2>
+    <p class="sr" data-ar="فريقنا متاح 24/7 — بيض مخصب، كتكوت يوم، أو كتكوت شهر" data-en="Our team is available 24/7 — fertilized eggs, day-old or month-old chicks" data-fr="Notre équipe est disponible 24/7 — œufs fécondés, poussins d'un jour ou d'un mois">Our team is available 24/7 — fertilized eggs, day-old or month-old chicks</p>
+    <div class="cta-btns sr">
+      <a href="tel:+212600000000" class="btn-gold" style="font-size:16px;padding:16px 44px">📞 <span data-ar="اتصل بنا" data-en="Call Us" data-fr="Appelez-Nous">Call Us</span></a>
+      <a href="https://wa.me/212600000000" class="btn-out-w" style="font-size:16px;padding:15px 44px">💬 WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand-name">Mr.<span>Rooster</span></div>
+        <p class="foot-desc" data-ar="متخصصون في إنتاج البيض المخصب والكتاكيت. جودة لا تُنافَس منذ 2009." data-en="Specialists in fertilized eggs & free-range chicks. Unmatched quality since 2009." data-fr="Spécialisés en œufs fécondés et poussins. Qualité inégalée depuis 2009.">Specialists in fertilized eggs & free-range chicks. Unmatched quality since 2009.</p>
+      </div>
+      <div class="foot-col">
+        <h4 data-ar="الصفحات" data-en="Pages" data-fr="Pages">Pages</h4>
+        <ul>
+          <li><a href="index.html"    data-ar="الرئيسية"    data-en="Home"       data-fr="Accueil">Home</a></li>
+          <li><a href="services.html" data-ar="خدماتنا"     data-en="Services"   data-fr="Services">Services</a></li>
+          <li><a href="about.html"    data-ar="من نحن"      data-en="About Us"   data-fr="À propos">About Us</a></li>
+          <li><a href="process.html"  data-ar="طريقة العمل" data-en="Process"    data-fr="Processus">Process</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4 data-ar="المنتجات" data-en="Products" data-fr="Produits">Products</h4>
+        <ul>
+          <li><a href="services.html" data-ar="البيض المخصب"   data-en="Fertilized Eggs"  data-fr="Œufs Fécondés">Fertilized Eggs</a></li>
+          <li><a href="services.html" data-ar="كتكوت عمر يوم"  data-en="Day-Old Chicks"   data-fr="Poussins 1 Jour">Day-Old Chicks</a></li>
+          <li><a href="services.html" data-ar="كتكوت عمر شهر"  data-en="Month-Old Chicks" data-fr="Poussins 1 Mois">Month-Old Chicks</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4 data-ar="تواصل معنا" data-en="Contact Us" data-fr="Contactez-Nous">Contact Us</h4>
+        <ul>
+          <li><a href="tel:+212600000000">📞 +212 6XX XXX XXX</a></li>
+          <li><a href="https://wa.me/212600000000">💬 WhatsApp</a></li>
+          <li><a href="mailto:info@mrrooster.com">📧 info@mrrooster.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2024 Mr.Rooster — <span data-ar="جميع الحقوق محفوظة" data-en="All Rights Reserved" data-fr="Tous Droits Réservés">All Rights Reserved</span></span>
+      <span>🐓 <span data-ar="البيض · الكتكوت يوم · الكتكوت شهر" data-en="Eggs · Day-Old · Month-Old" data-fr="Œufs · 1J · 1M">Eggs · Day-Old · Month-Old</span></span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
